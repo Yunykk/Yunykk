@@ -1,33 +1,15 @@
-<p align="center">
-  <img src="./assets/profile/intro.svg" width="100%" alt="hey, i'm Vadym. i build apps after class." />
-</p>
+# hey, i'm Vadym
 
-## work
+i code after school. sometimes i end up making beats in FL Studio instead.
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <sub>01 / AVAILABLE</sub><br /><br />
-      <a href="https://github.com/Yunykk/Kitto">
-        <img src="./assets/profile/kitto.png" width="100%" alt="Kitto's Tape Deck theme" />
-      </a>
-      <h3>Kitto</h3>
-      <p>A music player for my own files. It remembers where I left off.</p>
-      <a href="https://github.com/Yunykk/Kitto/releases">Download ↗</a> · <a href="https://github.com/Yunykk/Kitto">Source ↗</a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <sub>02 / IN PROGRESS</sub><br /><br />
-      <img src="./assets/profile/ottik-study.svg" width="100%" alt="An illustrative concept drawing of the Ottik E01 wired earphones" />
-      <h3>Ottik E01</h3>
-      <p>My first pair of wired earphones. Right now I'm comparing drivers.</p>
-      <sub>On my bench</sub>
-    </td>
-  </tr>
-</table>
+### [Kitto](https://github.com/Yunykk/Kitto)
 
-<p align="center">
-  <a href="https://yvvstudio.com/">Studio</a> ·
-  <a href="https://t.me/yunnnyk">Telegram</a> ·
-  <a href="https://x.com/yyunyk">X</a> ·
-  <a href="mailto:contact@yvvstudio.com">Email</a>
-</p>
+i keep my music in folders. with Kitto i can close the app halfway through a song and come back to the same spot.
+
+[download](https://github.com/Yunykk/Kitto/releases) · [tape deck screenshot](./assets/profile/kitto.png)
+
+### Ottik E01
+
+i'm trying to make my first pair of wired earphones. right now i'm comparing drivers and drawing the shells on paper.
+
+[studio](https://yvvstudio.com/) · [telegram](https://t.me/yunnnyk) · [x](https://x.com/yyunyk) · [email](mailto:contact@yvvstudio.com)
