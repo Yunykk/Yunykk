@@ -1,6 +1,6 @@
 # hey, i'm vadym.
 
-i'm a developer based near Frankfurt, Germany. i like making things and figuring out how they're made in the first place. mostly software, lately hardware, occasionally music. i also just bought a sewing machine.
+i'm a developer based near Frankfurt, Germany. i like making things and figuring out how they're made in the first place. mostly software, lately hardware, occasionally music. and i want u to know, i just bought a sewing machine, yeyyy.
 
 right now i'm working on **Ottik E01**, my first pair of wired earphones from scratch. i'm still at the stage where i'm comparing drivers and drawing little earphones on paper.
 
