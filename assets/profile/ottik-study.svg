@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="780" viewBox="0 0 1100 780" role="img" aria-labelledby="title description">
+  <title id="title">Ottik E01, concept study</title>
+  <desc id="description">Illustrative line drawings of a wired earphone shell and its side profile.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#c7c0b3" stroke-opacity=".42" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="paper" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f6f3eb"/><stop offset="1" stop-color="#e9e4da"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h1100v780H0z"/>
+  <path fill="url(#grid)" d="M58 148h984v470H58z"/>
+  <g fill="#58584e" font-family="monospace">
+    <text x="64" y="96" font-size="23" letter-spacing="3">E01 / SHELL STUDY</text>
+    <text x="1036" y="96" text-anchor="end" font-size="20" letter-spacing="3">CONCEPT</text>
+    <text x="64" y="705" font-size="21">01   HOUSING</text>
+    <text x="1036" y="705" text-anchor="end" font-size="21">02   SIDE PROFILE</text>
+  </g>
+  <g fill="none" stroke="#a29c90" stroke-width="1.5">
+    <path d="M64 121h972m-972 542h972 M108 384h881 M289 182v390 M811 182v390"/>
+    <path d="M108 375v18m881-18v18 M280 182h18 M280 572h18 M802 182h18 M802 572h18"/>
+    <path d="m166 213 49 37m255 216 55 42 M672 238l50 27m182 180 55 42"/>
+  </g>
+  <g fill="#eee9de" fill-opacity=".72" stroke="#53574e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M202 445c-38-31-54-80-41-125 14-50 47-61 95-79 32-12 57-40 95-46 65-10 115 38 114 101 0 48-38 64-71 84-37 22-48 59-85 82-33 20-76 9-107-17Z"/>
+    <path d="M697 421c-27-23-33-59-22-89 14-41 47-47 82-67 31-18 54-41 90-26 26 10 38 39 28 67-12 32-38 46-68 58-26 10-45 47-67 58-15 8-29 8-43-1Z"/>
+    <path d="M872 279l45-17 26 14-5 33-61 21-14-17Z"/>
+    <path d="m245 462-10 48 32 6 13-43M716 428l-8 39 29 5 10-50"/>
+  </g>
+  <g fill="none" stroke="#72746a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M212 422c-28-28-36-71-21-99 17-34 40-40 79-57 43-19 60-47 100-44 42 3 65 40 64 75-2 37-30 47-61 67-38 24-49 57-78 73-25 14-61 7-83-15Z"/>
+    <path d="M238 510c-5 37-32 58-62 51-16-3-15-19-3-22 8-2 14 2 15 7m74-28c-6 44-33 65-66 66"/>
+    <path d="M710 470c-4 38-17 66-48 74m72-69c-5 35-18 59-42 73"/>
+    <ellipse cx="924" cy="287" rx="14" ry="22" transform="rotate(18 924 287)"/>
+    <path d="M699 405c-21-26-21-56-8-78 15-24 41-31 70-49 38-24 63-42 87-24 27 20 15 55-17 74-25 15-41 22-55 43-19 29-34 47-55 47-9 0-16-5-22-13Z"/>
+  </g>
+  <g fill="none" stroke="#ae592d" stroke-width="2">
+    <path d="M358 192h20m-10-10v20 M941 261h20m-10-10v20"/>
+    <path d="M334 376c22-28 63-43 75-73" opacity=".8"/>
+  </g>
+</svg>

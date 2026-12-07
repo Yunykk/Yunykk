@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title description">
+  <title id="title">hey, i'm Vadym.</title>
+  <desc id="description">i build apps after class.</desc>
+  <defs>
+    <linearGradient id="aluminum" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e4e5e3"/>
+      <stop offset="1" stop-color="#cacccd"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="380" fill="url(#aluminum)"/>
+  <g fill="none" stroke="#656965" stroke-width="1">
+    <path d="M56 128H1144 M56 121V135 M418 121V135 M782 121V135 M1144 121V135"/>
+    <path d="M123 101V88H140V71H157V54H174V101Z M117 101H180 M140 83V93 M151 71H162 M168 54H180"/>
+    <path d="M484 101V54A47 47 0 0 1 531 101Z M478 101H537 M484 48V60 M526 56H536 M531 51V61"/>
+    <circle cx="874" cy="78" r="26"/>
+    <circle cx="907" cy="78" r="26"/>
+    <path d="M842 78H854 M868 52H880 M869 104H879 M901 52H913 M901 104H913 M928 78H938"/>
+  </g>
+  <g fill="#4a4e4b" font-family="Helvetica Neue, Segoe UI, Arial, sans-serif" font-size="24" font-weight="400">
+    <text x="202" y="86">work</text>
+    <text x="558" y="86">bench</text>
+    <text x="958" y="86">links</text>
+  </g>
+  <circle cx="1144" cy="128" r="3" fill="#ad5428"/>
+  <g text-anchor="middle" fill="#191b1a" font-family="Helvetica Neue, Segoe UI Light, Liberation Sans, Arial, sans-serif">
+    <text x="600" y="267" font-size="108" font-weight="300" letter-spacing="-5.5">hey, i’m Vadym.</text>
+    <text x="600" y="325" font-size="33" font-weight="400" letter-spacing="-0.4">i build apps after class.</text>
+  </g>
+</svg>
